@@ -1,0 +1,9 @@
+../Core/Src/sensor.c:24:13:check_adc	3
+../Core/Src/sensor.c:28:14:read_temperature	1
+../Core/Src/sensor.c:32:6:MUX_SetChannel	1
+../Core/Src/sensor.c:38:6:HAL_ADC_ConvCpltCallback	7
+../Core/Src/sensor.c:60:6:HAL_GPIO_EXTI_Callback	3
+../Core/Src/sensor.c:81:6:Sensors_Init	1
+../Core/Src/sensor.c:86:6:Sensors_StopDMA	1
+../Core/Src/sensor.c:91:7:Sensors_GetAverage	3
+../Core/Src/sensor.c:100:6:Sensor_IsFailed	1

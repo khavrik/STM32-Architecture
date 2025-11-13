@@ -1,0 +1,3 @@
+../Core/Src/motor.c:15:6:Motor_Init	1
+../Core/Src/motor.c:20:6:Motor_Ctrl	3
+../Core/Src/motor.c:29:6:Motor_Stop	1

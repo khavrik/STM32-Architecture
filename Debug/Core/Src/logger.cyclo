@@ -1,0 +1,4 @@
+../Core/Src/logger.c:13:6:Logger_Init	1
+../Core/Src/logger.c:17:6:Logger_Print	2
+../Core/Src/logger.c:29:6:Logger_Info	2
+../Core/Src/logger.c:43:6:Logger_Error	2
